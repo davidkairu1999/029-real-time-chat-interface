@@ -44,3 +44,7 @@ Only Chromium was executed. Background-tab timer throttling can delay expiry bey
 ## Release evidence boundary
 
 The coordinating release step records the exact published SHA, public repository visibility, successful matching Actions run, actual live HTTPS behavior, portfolio release, and master-index synchronization. This document alone verifies local implementation. Personal documentation review, walkthrough, and independent change remain pending.
+
+## Verified release checkpoint
+
+The public repository, tested application SHA, successful workflow and verified live demonstration are recorded in [the release checkpoint](release.md). Application status is **Implemented**; personal learning remains pending.

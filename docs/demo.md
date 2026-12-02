@@ -16,3 +16,7 @@ Actual screenshots captured after sending messages in both directions: [mobile 3
 The automated suite additionally injects invalid/duplicate/oversized events, verifies text-only rendering, exercises 100-message retention, simulates unavailable BroadcastChannel, and checks typing expiry without a stop event.
 
 Tabs must use the same origin and browser partition. Different browsers/profiles/devices are outside the demonstration. The coordinating release step records the actual live HTTPS URL and matching published SHA/CI evidence; this local guide does not invent a verified deployment.
+
+## Verified release checkpoint
+
+The public repository, tested application SHA, successful workflow and verified live demonstration are recorded in [the release checkpoint](release.md). Application status is **Implemented**; personal learning remains pending.

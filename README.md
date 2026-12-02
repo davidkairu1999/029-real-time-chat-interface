@@ -47,3 +47,7 @@ Messages are limited to **1,000 UTF-16 code units**, matching native textarea le
 [Architecture](docs/architecture.md) · [Learning guide](docs/learning-guide.md) · [Verification](docs/verification.md) · [Demo](docs/demo.md) · [Project report](docs/project-report.md)
 
 **Reserved independent challenge, unimplemented:** bounded history synchronization for late joiners using request/response events and deduplication. All personal learning steps remain pending. This project is not marked Completed.
+
+## Verified release checkpoint
+
+The public repository, tested application SHA, successful workflow and verified live demonstration are recorded in [the release checkpoint](docs/release.md). Application status is **Implemented**; personal learning remains pending.
